@@ -4,4 +4,12 @@ class Solution(object):
         :type nums: List[int]
         :rtype: bool
         """
-        return len(set(nums)) != len(nums)
+        result =False
+        chk=set(nums)
+        if len(nums)!=len(chk):
+            result = True
+        return result  
+        
+
+
+        
