@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/saawant07/leetcode/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/saawant07/leetcode/tree/master/0014-longest-common-prefix) |
+| [0049-group-anagrams](https://github.com/saawant07/leetcode/tree/master/0049-group-anagrams) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/saawant07/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/saawant07/leetcode/tree/master/0136-single-number) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/saawant07/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -21,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/saawant07/leetcode/tree/master/0001-two-sum) |
+| [0049-group-anagrams](https://github.com/saawant07/leetcode/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/saawant07/leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/saawant07/leetcode/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/saawant07/leetcode/tree/master/0349-intersection-of-two-arrays) |
@@ -35,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/saawant07/leetcode/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/saawant07/leetcode/tree/master/0020-valid-parentheses) |
+| [0049-group-anagrams](https://github.com/saawant07/leetcode/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/saawant07/leetcode/tree/master/0058-length-of-last-word) |
 | [0242-valid-anagram](https://github.com/saawant07/leetcode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/saawant07/leetcode/tree/master/0344-reverse-string) |
@@ -75,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/saawant07/leetcode/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/saawant07/leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/saawant07/leetcode/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/saawant07/leetcode/tree/master/0349-intersection-of-two-arrays) |
