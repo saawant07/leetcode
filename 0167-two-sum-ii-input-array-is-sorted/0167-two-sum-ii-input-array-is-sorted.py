@@ -11,4 +11,4 @@ class Solution(object):
                 high-=1
             else:
                 low+=1
-        return result
+        
