@@ -8,7 +8,17 @@ class Solution(object):
         for i in s:
             if i.isalnum():
                 clean+=i.lower()
-        if clean[::-1]==clean:
-            return True
-        else:
-            return False
+
+
+
+        low = 0
+        high = len(clean)
+        result = True
+        while high>low:
+            if clean[low] != clean[high-1]:
+                result = False
+                break
+            else:
+                high-=1
+                low+=1
+        return result
