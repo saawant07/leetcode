@@ -4,18 +4,16 @@ class Solution(object):
         :type s: str
         :rtype: bool
         """
-        stack=[]
+        stack =[]
+        result =True
+        pair = {'(':')','[':']','{':'}'}
         for i in s:
-            if i in "({[":
+            if i in pair:
                 stack.append(i)
             else:
                 if not stack:
                     return False
-                top=stack.pop()
-                if i==")" and top!="(":
-                    return False    
-                if i=="}" and top!="{":
-                    return False 
-                if i=="]" and top!="[":
-                    return False   
-        return not stack
+                top = stack.pop()
+                if i != pair[top]:
+                    result = False
+        return result and len(stack) == 0
