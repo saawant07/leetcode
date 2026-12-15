@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/saawant07/leetcode/tree/master/0020-valid-parentheses) |
+| [0225-implement-stack-using-queues](https://github.com/saawant07/leetcode/tree/master/0225-implement-stack-using-queues) |
 | [0682-baseball-game](https://github.com/saawant07/leetcode/tree/master/0682-baseball-game) |
 ## Simulation
 |  |
@@ -157,4 +158,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/saawant07/leetcode/tree/master/0011-container-with-most-water) |
+## Design
+|  |
+| ------- |
+| [0225-implement-stack-using-queues](https://github.com/saawant07/leetcode/tree/master/0225-implement-stack-using-queues) |
+## Queue
+|  |
+| ------- |
+| [0225-implement-stack-using-queues](https://github.com/saawant07/leetcode/tree/master/0225-implement-stack-using-queues) |
 <!---LeetCode Topics End-->
